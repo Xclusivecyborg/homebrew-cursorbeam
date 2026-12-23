@@ -5,7 +5,7 @@ class Cursorbeam < Formula
 
   on_macos do
     url "https://github.com/Xclusivecyborg/cursorbeam-releases/releases/download/v1.1.0/cursorbeam-macos.zip"
-    sha256 "4b99680139a2e6894563cebdfec0dd075486168f7f5cb47726f2ffa1c768838c"
+    sha256 "e0c31f7d10db609755a6fab7c0cd02c324972c392e6beb7360f94b71943a8bf6"
   end
 
   def install
