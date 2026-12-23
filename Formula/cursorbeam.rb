@@ -1,11 +1,11 @@
 class Cursorbeam < Formula
   desc "Turn your iPhone into a wireless Mac trackpad"
   homepage "https://www.xclusivecyborg.xyz/cursorbeam"
-  version "1.0.3"
+  version "1.1.0"
 
   on_macos do
-    url "https://github.com/Xclusivecyborg/cursorbeam-releases/releases/download/v1.0.3/cursorbeam-macos.zip"
-    sha256 "d28c896497435cc10c9bf893b8f8ed724cac2b157e2cd1427ebdc3ba309523ae"
+    url "https://github.com/Xclusivecyborg/cursorbeam-releases/releases/download/v1.1.0/cursorbeam-macos.zip"
+    sha256 "4b99680139a2e6894563cebdfec0dd075486168f7f5cb47726f2ffa1c768838c"
   end
 
   def install
